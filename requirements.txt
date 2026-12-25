@@ -1,0 +1,11 @@
+numpy==2.3.5
+scipy
+scikit-learn
+pandas
+pyarrow
+pyyaml
+pytest
+huggingface_hub
+torch==2.15.0
+sentence-transformers==6.1.0
+matplotlib

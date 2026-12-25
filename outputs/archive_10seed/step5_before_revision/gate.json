@@ -1,0 +1,11 @@
+{
+  "jobs": 230,
+  "expected": 230,
+  "all_runs_complete": true,
+  "failures": 0,
+  "missing_metrics": 0,
+  "converged_fraction": 0.9954703832752613,
+  "split_violations": 0,
+  "rerun_identical": "5/5",
+  "passed": true
+}

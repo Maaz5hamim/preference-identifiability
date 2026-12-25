@@ -1,0 +1,37 @@
+# Step 5: MultiPref evaluation. Written before any model was run on the real labels.
+pools: [normal, expert]          # normal = primary (89 annotators), expert = secondary
+folds: 5
+repeats: [0, 1]                  # two seeded 5-fold partitions, 10 fits per split
+splits: [within, prompt, annotator]
+variants:                        # label weight by preference strength; exact ties are dropped
+  binary:   {clearly: 1.0, slightly: 1.0}   # primary
+  strong:   {clearly: 1.0, slightly: 0.0}
+  weighted: {clearly: 1.0, slightly: 0.5}
+  # Secondary, added after a one-fold timing run showed models level with the base rate:
+  # binary labels, with a constant feature so each group can express a side bias.
+  intercept: {clearly: 1.0, slightly: 1.0}
+primary_variant: binary
+k_values: [1, 2, 3, 4]
+inner_holdout: 0.2               # within-annotator holdout of the training labels, for choosing K
+
+domain_control:                  # refit inside one broad domain (highest_level_degree)
+  column: highest_level_degree
+  domains: ["Arts & Humanities", "Health and welfare", "Social Sciences",
+            "Information and Communication Technologies"]     # the four largest
+  split: within
+  min_labels_per_annotator: 10
+
+full_data_diagnostics:           # not used for any held-out score
+  priors: {default: [2, 8], mean10: [1, 9], mean30: [3, 7]}
+  seeds: [0, 1, 2]
+  permutations: 10000            # group membership versus annotator subject and category mix
+
+reading_rule: >
+  Primary: within-annotator split, binary labels, per-annotator held-out NLL, paired
+  differences of B4 (pre-set K and paired K) against base rate, B1, B2, B4-K1 and B3.
+  A model is called better only if the 95% t interval across annotators lies entirely
+  on its side of zero. No multiple-comparison correction. Flip rates are model-implied.
+
+gate:
+  min_converged_fraction: 0.95
+  rerun_sample: 5

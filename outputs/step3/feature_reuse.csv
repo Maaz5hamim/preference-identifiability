@@ -1,0 +1,3 @@
+labels_per_annotator,n_annotators,overlap,repeat_fraction,n_comparisons
+500,40,0.3,0.0,15385
+500,80,0.3,0.0,30769

@@ -1,0 +1,26 @@
+# Step 4: the two misspecification stress tests. Repeat-budget curves are not rerun:
+# they come from the Step 3 overlap x repeat grid (configs/grids_2d.yaml).
+# Written before the Step 4 sweep was run.
+seeds: [100, 120]                   # 20 for the final figures (10 in the Step 4 run)
+repeat_fraction: [0.0, 0.10, 0.25, 0.50]
+labels_per_annotator: [60, 150]     # two budgets
+
+# Base overlap. Each condition is paired by seed with a fixed-opinion control run here
+# (Step 3 did not store signed flip-rate error and has no 150-label repeat cells).
+conditions:
+  resampled: {opinion: resampled}
+  drift: {drift: true}              # 0.5 eps -> 1.5 eps, capped below 0.5
+# H4 depends on how uncertain opinions are, so also vary decisiveness (first budget only).
+resampled_decisiveness: [0.70, 0.90]
+
+# Reading rule, fixed in advance: a condition "inflates" (or "deflates") flip-rate estimates
+# when the paired difference in mean signed error against the fixed-opinion run has a
+# 95% t interval entirely above (below) zero. The same rule applies to ARI and accuracy.
+primary_model: B4@true_k            # B4 (both K rules), B3 and B4-K1 are reported too
+
+gate:
+  all_runs_complete: true
+  no_missing_metrics: true
+  min_converged_fraction: 0.95
+  rerun_sample_identical: 5
+  matches_step3: true               # shared fixed-opinion runs reproduce Step 3 exactly

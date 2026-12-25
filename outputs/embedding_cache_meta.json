@@ -1,0 +1,50 @@
+{
+  "data": {
+    "dataset": "allenai/multipref",
+    "dataset_revision": "12910233a0238a997ebe425656e9dfed7b0ff031",
+    "dataset_file": "data/train-00000-of-00001.parquet",
+    "cache_dir": "data/cache"
+  },
+  "embedding": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "max_word_pieces": 256,
+    "batch_size": 64
+  },
+  "audit": {
+    "n_rows": 10461,
+    "n_comparison_ids": 10461,
+    "n_prompt_ids": 5323,
+    "normal": {
+      "annotators": 89,
+      "labels": 20922,
+      "mean_labels_per_annotator": 235.1,
+      "repeated_annotator_comparison_pairs": 0,
+      "overall_pref_counts": {
+        "A-is-clearly-better": 2151,
+        "B-is-slightly-better": 5046,
+        "Tie": 5443,
+        "B-is-clearly-better": 4967,
+        "A-is-slightly-better": 3315
+      }
+    },
+    "expert": {
+      "annotators": 138,
+      "labels": 20922,
+      "mean_labels_per_annotator": 151.6,
+      "repeated_annotator_comparison_pairs": 0,
+      "overall_pref_counts": {
+        "A-is-clearly-better": 1972,
+        "B-is-clearly-better": 4286,
+        "Tie": 5554,
+        "B-is-slightly-better": 5444,
+        "A-is-slightly-better": 3666
+      }
+    }
+  },
+  "texts": 20922,
+  "chunks": 45764,
+  "fraction_texts_multi_chunk": 0.621,
+  "identical_embedding_pairs": 4,
+  "seconds": 265.3
+}

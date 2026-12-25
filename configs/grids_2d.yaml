@@ -1,0 +1,13 @@
+# Step 3 targeted two-factor grids.
+overlap_x_repeat:
+  seeds: [100, 120]           # 20 seeds: the pilot showed noisy overlap comparisons
+  overlap: [0.10, 0.30, 0.60]
+  repeat_fraction: [0.0, 0.10, 0.25, 0.50]
+labels_x_minority:
+  seeds: [100, 120]
+  labels_per_annotator: [5, 15, 60, 150, 500]
+  minority_share: [0.05, 0.10, 0.25, 0.40]
+noise_x_separation:
+  seeds: [100, 120]
+  eps_mean: [0.05, 0.15, 0.30]
+  separation: [0.20, 0.50, 0.85]

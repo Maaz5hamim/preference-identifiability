@@ -1,0 +1,312 @@
+{
+  "jobs": 340,
+  "expected": 340,
+  "all_runs_complete": true,
+  "failures": 0,
+  "missing_metrics": 0,
+  "converged_fraction": 0.9934331797235023,
+  "split_violations": 0,
+  "rerun_identical": "5/5",
+  "passed": true
+}
+split                      annotator  prompt  within
+variant  test   model                               
+binary   all    B1            0.6508  0.6527  0.6504
+                B2            0.6577  0.6568  0.6569
+                B3            0.6509  0.6517  0.6504
+                B3@paired     0.6509  0.6517  0.6504
+                B4            0.6503  0.6499  0.6485
+...                              ...     ...     ...
+weighted strong B3@paired     0.6293  0.6300  0.6287
+                B4            0.6263  0.6241  0.6223
+                B4-K1         0.6263  0.6241  0.6223
+                B4@paired     0.6263  0.6241  0.6223
+                base_rate     0.6157  0.6157  0.6156
+
+[64 rows x 3 columns]
+pool                       expert                                                                                                                               normal                                                                                                                                                                                                                                                                  
+variant                    binary                                                           intercept                                                           binary                                                           intercept                                                           strong                                                           weighted                                                          
+model                          B1     B2     B3 B3@paired     B4  B4-K1 B4@paired base_rate        B1     B2     B3 B3@paired     B4  B4-K1 B4@paired base_rate     B1     B2     B3 B3@paired     B4  B4-K1 B4@paired base_rate        B1     B2     B3 B3@paired     B4  B4-K1 B4@paired base_rate     B1     B2     B3 B3@paired     B4  B4-K1 B4@paired base_rate       B1     B2     B3 B3@paired     B4  B4-K1 B4@paired base_rate
+                 split                                                                                                                                                                                                                                                                                                                                                                                                                  
+acc              annotator  0.600  0.587  0.600     0.601  0.601  0.601     0.601     0.633     0.636  0.634  0.637     0.637  0.637  0.637     0.637     0.633  0.617  0.610  0.616     0.616  0.617  0.617     0.617     0.647     0.649  0.648  0.650     0.649  0.650  0.650     0.650     0.647  0.618  0.619  0.618     0.618  0.620  0.620     0.619     0.647    0.619  0.610  0.617     0.617  0.617  0.617     0.617     0.647
+                 prompt     0.601  0.587  0.601     0.599  0.601  0.601     0.601     0.633     0.635  0.632  0.636     0.636  0.636  0.636     0.636     0.633  0.616  0.603  0.618     0.618  0.618  0.618     0.618     0.647     0.647  0.648  0.648     0.648  0.649  0.649     0.649     0.647  0.621  0.616  0.620     0.620  0.619  0.619     0.619     0.647    0.619  0.605  0.619     0.619  0.618  0.618     0.618     0.647
+                 within     0.601  0.588  0.601     0.600  0.603  0.603     0.603     0.633     0.638  0.633  0.636     0.637  0.637  0.637     0.637     0.633  0.619  0.601  0.619     0.619  0.617  0.617     0.617     0.647     0.649  0.646  0.649     0.649  0.650  0.650     0.650     0.647  0.617  0.615  0.618     0.618  0.618  0.618     0.618     0.647    0.619  0.604  0.620     0.620  0.618  0.618     0.618     0.647
+ece              annotator  0.090  0.109  0.090     0.089  0.082  0.082     0.082     0.021     0.024  0.030  0.027     0.026  0.033  0.033     0.033     0.021  0.092  0.112  0.090     0.090  0.084  0.084     0.084     0.011     0.020  0.027  0.019     0.019  0.023  0.023     0.023     0.011  0.088  0.090  0.087     0.087  0.081  0.081     0.081     0.051    0.090  0.109  0.089     0.089  0.083  0.083     0.083     0.018
+                 prompt     0.090  0.105  0.089     0.089  0.078  0.078     0.078     0.008     0.016  0.017  0.018     0.018  0.027  0.027     0.027     0.008  0.094  0.113  0.092     0.092  0.088  0.088     0.088     0.012     0.023  0.022  0.021     0.021  0.020  0.020     0.020     0.012  0.090  0.093  0.088     0.088  0.085  0.085     0.085     0.051    0.091  0.111  0.090     0.090  0.085  0.085     0.085     0.017
+                 within     0.088  0.106  0.088     0.088  0.078  0.078     0.078     0.008     0.015  0.019  0.014     0.015  0.023  0.023     0.023     0.008  0.091  0.114  0.090     0.090  0.086  0.086     0.086     0.007     0.015  0.021  0.018     0.018  0.020  0.020     0.020     0.007  0.087  0.093  0.086     0.086  0.083  0.083     0.083     0.051    0.089  0.112  0.088     0.088  0.083  0.083     0.083     0.016
+implied_eps_mean annotator    NaN  0.173    NaN       NaN  0.201  0.201     0.201       NaN       NaN  0.173    NaN       NaN  0.200  0.200     0.200       NaN    NaN  0.172    NaN       NaN  0.174  0.174     0.174       NaN       NaN  0.172    NaN       NaN  0.166  0.166     0.166       NaN    NaN  0.126    NaN       NaN  0.172  0.172     0.171       NaN      NaN  0.160    NaN       NaN  0.169  0.169     0.169       NaN
+                 prompt       NaN  0.173    NaN       NaN  0.194  0.194     0.194       NaN       NaN  0.173    NaN       NaN  0.194  0.194     0.194       NaN    NaN  0.173    NaN       NaN  0.173  0.173     0.173       NaN       NaN  0.173    NaN       NaN  0.166  0.166     0.166       NaN    NaN  0.126    NaN       NaN  0.170  0.170     0.170       NaN      NaN  0.161    NaN       NaN  0.167  0.167     0.167       NaN
+                 within       NaN  0.170    NaN       NaN  0.194  0.194     0.194       NaN       NaN  0.170    NaN       NaN  0.195  0.195     0.195       NaN    NaN  0.171    NaN       NaN  0.173  0.173     0.173       NaN       NaN  0.171    NaN       NaN  0.165  0.165     0.165       NaN    NaN  0.127    NaN       NaN  0.170  0.170     0.170       NaN      NaN  0.159    NaN       NaN  0.168  0.168     0.168       NaN
+mean_k           annotator    NaN    NaN  1.000     1.400  1.000  1.000     1.000       NaN       NaN    NaN  1.000     1.400  1.000  1.000     1.000       NaN    NaN    NaN  1.000     1.000  1.000  1.000     1.000       NaN       NaN    NaN  1.000     1.200  1.000  1.000     1.000       NaN    NaN    NaN  1.000     1.000  1.000  1.000     1.200       NaN      NaN    NaN  1.000     1.000  1.000  1.000     1.000       NaN
+                 prompt       NaN    NaN  1.000     1.200  1.000  1.000     1.000       NaN       NaN    NaN  1.000     1.200  1.000  1.000     1.000       NaN    NaN    NaN  1.000     1.000  1.000  1.000     1.000       NaN       NaN    NaN  1.000     1.000  1.000  1.000     1.000       NaN    NaN    NaN  1.000     1.000  1.000  1.000     1.000       NaN      NaN    NaN  1.000     1.000  1.000  1.000     1.000       NaN
+                 within       NaN    NaN  1.000     1.100  1.000  1.000     1.000       NaN       NaN    NaN  1.000     1.200  1.000  1.000     1.000       NaN    NaN    NaN  1.000     1.000  1.000  1.000     1.000       NaN       NaN    NaN  1.000     1.000  1.000  1.000     1.000       NaN    NaN    NaN  1.000     1.100  1.000  1.000     1.000       NaN      NaN    NaN  1.000     1.000  1.000  1.000     1.000       NaN
+  pool     split   variant     model    versus    diff   ci95  annotators verdict
+expert annotator    binary        B4 base_rate  0.0046 0.0082         138 unclear
+expert annotator    binary        B4        B1  0.0020 0.0026         138 unclear
+expert annotator    binary        B4        B2 -0.0051 0.0047         138  better
+expert annotator    binary        B4     B4-K1  0.0000 0.0000         138 unclear
+expert annotator    binary        B4        B3  0.0017 0.0025         138 unclear
+expert annotator    binary B4@paired base_rate  0.0046 0.0082         138 unclear
+expert annotator    binary B4@paired        B1  0.0020 0.0026         138 unclear
+expert annotator    binary B4@paired        B2 -0.0051 0.0047         138  better
+expert annotator    binary B4@paired     B4-K1  0.0000 0.0000         138 unclear
+expert annotator    binary B4@paired B3@paired  0.0017 0.0024         138 unclear
+expert annotator    binary     B4-K1 base_rate  0.0046 0.0082         138 unclear
+expert annotator    binary     B4-K1        B1  0.0020 0.0026         138 unclear
+expert annotator    binary     B4@K2     B4-K1 -0.0006 0.0008         138 unclear
+expert annotator    binary     B3@K2     B3@K1 -0.0004 0.0007         138 unclear
+expert annotator intercept        B4 base_rate -0.0111 0.0057         138  better
+expert annotator intercept        B4        B1  0.0025 0.0024         138   worse
+expert annotator intercept        B4        B2 -0.0014 0.0036         138 unclear
+expert annotator intercept        B4     B4-K1  0.0000 0.0000         138 unclear
+expert annotator intercept        B4        B3  0.0019 0.0023         138 unclear
+expert annotator intercept B4@paired base_rate -0.0111 0.0057         138  better
+expert annotator intercept B4@paired        B1  0.0025 0.0024         138   worse
+expert annotator intercept B4@paired        B2 -0.0014 0.0036         138 unclear
+expert annotator intercept B4@paired     B4-K1  0.0000 0.0000         138 unclear
+expert annotator intercept B4@paired B3@paired  0.0019 0.0022         138 unclear
+expert annotator intercept     B4-K1 base_rate -0.0111 0.0057         138  better
+expert annotator intercept     B4-K1        B1  0.0025 0.0024         138   worse
+expert annotator intercept     B4@K2     B4-K1 -0.0005 0.0008         138 unclear
+expert annotator intercept     B3@K2     B3@K1 -0.0002 0.0007         138 unclear
+expert    prompt    binary        B4 base_rate  0.0035 0.0084         138 unclear
+expert    prompt    binary        B4        B1 -0.0004 0.0040         138 unclear
+expert    prompt    binary        B4        B2 -0.0043 0.0048         138 unclear
+expert    prompt    binary        B4     B4-K1  0.0000 0.0000         138 unclear
+expert    prompt    binary        B4        B3  0.0002 0.0040         138 unclear
+expert    prompt    binary B4@paired base_rate  0.0035 0.0084         138 unclear
+expert    prompt    binary B4@paired        B1 -0.0004 0.0040         138 unclear
+expert    prompt    binary B4@paired        B2 -0.0043 0.0048         138 unclear
+expert    prompt    binary B4@paired     B4-K1  0.0000 0.0000         138 unclear
+expert    prompt    binary B4@paired B3@paired  0.0005 0.0037         138 unclear
+expert    prompt    binary     B4-K1 base_rate  0.0035 0.0084         138 unclear
+expert    prompt    binary     B4-K1        B1 -0.0004 0.0040         138 unclear
+expert    prompt    binary     B4@K2     B4-K1  0.0041 0.0022         138   worse
+expert    prompt    binary     B3@K2     B3@K1 -0.0014 0.0031         138 unclear
+expert    prompt intercept        B4 base_rate -0.0133 0.0068         138  better
+expert    prompt intercept        B4        B1 -0.0012 0.0047         138 unclear
+expert    prompt intercept        B4        B2 -0.0022 0.0035         138 unclear
+expert    prompt intercept        B4     B4-K1  0.0000 0.0000         138 unclear
+expert    prompt intercept        B4        B3 -0.0005 0.0047         138 unclear
+expert    prompt intercept B4@paired base_rate -0.0133 0.0068         138  better
+expert    prompt intercept B4@paired        B1 -0.0012 0.0047         138 unclear
+expert    prompt intercept B4@paired        B2 -0.0022 0.0035         138 unclear
+expert    prompt intercept B4@paired     B4-K1  0.0000 0.0000         138 unclear
+expert    prompt intercept B4@paired B3@paired  0.0006 0.0044         138 unclear
+expert    prompt intercept     B4-K1 base_rate -0.0133 0.0068         138  better
+expert    prompt intercept     B4-K1        B1 -0.0012 0.0047         138 unclear
+expert    prompt intercept     B4@K2     B4-K1  0.0041 0.0024         138   worse
+expert    prompt intercept     B3@K2     B3@K1 -0.0021 0.0036         138 unclear
+expert    within    binary        B4 base_rate  0.0028 0.0086         138 unclear
+expert    within    binary        B4        B1 -0.0001 0.0039         138 unclear
+expert    within    binary        B4        B2 -0.0041 0.0048         138 unclear
+expert    within    binary        B4     B4-K1  0.0000 0.0000         138 unclear
+expert    within    binary        B4        B3  0.0002 0.0039         138 unclear
+expert    within    binary B4@paired base_rate  0.0028 0.0086         138 unclear
+expert    within    binary B4@paired        B1 -0.0001 0.0039         138 unclear
+expert    within    binary B4@paired        B2 -0.0041 0.0048         138 unclear
+expert    within    binary B4@paired     B4-K1  0.0000 0.0000         138 unclear
+expert    within    binary B4@paired B3@paired  0.0002 0.0038         138 unclear
+expert    within    binary     B4-K1 base_rate  0.0028 0.0086         138 unclear
+expert    within    binary     B4-K1        B1 -0.0001 0.0039         138 unclear
+expert    within    binary     B4@K2     B4-K1  0.0026 0.0025         138   worse
+expert    within    binary     B3@K2     B3@K1 -0.0005 0.0032         138 unclear
+expert    within intercept        B4 base_rate -0.0142 0.0067         138  better
+expert    within intercept        B4        B1 -0.0012 0.0046         138 unclear
+expert    within intercept        B4        B2 -0.0022 0.0037         138 unclear
+expert    within intercept        B4     B4-K1  0.0000 0.0000         138 unclear
+expert    within intercept        B4        B3 -0.0007 0.0046         138 unclear
+expert    within intercept B4@paired base_rate -0.0142 0.0067         138  better
+expert    within intercept B4@paired        B1 -0.0012 0.0046         138 unclear
+expert    within intercept B4@paired        B2 -0.0022 0.0037         138 unclear
+expert    within intercept B4@paired     B4-K1  0.0000 0.0000         138 unclear
+expert    within intercept B4@paired B3@paired -0.0002 0.0043         138 unclear
+expert    within intercept     B4-K1 base_rate -0.0142 0.0067         138  better
+expert    within intercept     B4-K1        B1 -0.0012 0.0046         138 unclear
+expert    within intercept     B4@K2     B4-K1  0.0021 0.0027         138 unclear
+expert    within intercept     B3@K2     B3@K1 -0.0026 0.0033         138 unclear
+normal annotator    binary        B4 base_rate  0.0001 0.0059          89 unclear
+normal annotator    binary        B4        B1 -0.0012 0.0015          89 unclear
+normal annotator    binary        B4        B2 -0.0090 0.0036          89  better
+normal annotator    binary        B4     B4-K1  0.0000 0.0000          89 unclear
+normal annotator    binary        B4        B3 -0.0010 0.0012          89 unclear
+normal annotator    binary B4@paired base_rate  0.0001 0.0059          89 unclear
+normal annotator    binary B4@paired        B1 -0.0012 0.0015          89 unclear
+normal annotator    binary B4@paired        B2 -0.0090 0.0036          89  better
+normal annotator    binary B4@paired     B4-K1  0.0000 0.0000          89 unclear
+normal annotator    binary B4@paired B3@paired -0.0010 0.0012          89 unclear
+normal annotator    binary     B4-K1 base_rate  0.0001 0.0059          89 unclear
+normal annotator    binary     B4-K1        B1 -0.0012 0.0015          89 unclear
+normal annotator    binary     B4@K2     B4-K1  0.0001 0.0004          89 unclear
+normal annotator    binary     B3@K2     B3@K1 -0.0004 0.0002          89  better
+normal annotator intercept        B4 base_rate -0.0196 0.0045          89  better
+normal annotator intercept        B4        B1 -0.0002 0.0014          89 unclear
+normal annotator intercept        B4        B2 -0.0055 0.0026          89  better
+normal annotator intercept        B4     B4-K1  0.0000 0.0000          89 unclear
+normal annotator intercept        B4        B3  0.0002 0.0011          89 unclear
+normal annotator intercept B4@paired base_rate -0.0196 0.0045          89  better
+normal annotator intercept B4@paired        B1 -0.0002 0.0014          89 unclear
+normal annotator intercept B4@paired        B2 -0.0055 0.0026          89  better
+normal annotator intercept B4@paired     B4-K1  0.0000 0.0000          89 unclear
+normal annotator intercept B4@paired B3@paired  0.0002 0.0010          89 unclear
+normal annotator intercept     B4-K1 base_rate -0.0196 0.0045          89  better
+normal annotator intercept     B4-K1        B1 -0.0002 0.0014          89 unclear
+normal annotator intercept     B4@K2     B4-K1  0.0001 0.0003          89 unclear
+normal annotator intercept     B3@K2     B3@K1 -0.0001 0.0003          89 unclear
+normal    prompt    binary        B4 base_rate  0.0011 0.0062          89 unclear
+normal    prompt    binary        B4        B1 -0.0018 0.0029          89 unclear
+normal    prompt    binary        B4        B2 -0.0066 0.0036          89  better
+normal    prompt    binary        B4     B4-K1  0.0000 0.0000          89 unclear
+normal    prompt    binary        B4        B3 -0.0007 0.0029          89 unclear
+normal    prompt    binary B4@paired base_rate  0.0011 0.0062          89 unclear
+normal    prompt    binary B4@paired        B1 -0.0018 0.0029          89 unclear
+normal    prompt    binary B4@paired        B2 -0.0066 0.0036          89  better
+normal    prompt    binary B4@paired     B4-K1  0.0000 0.0000          89 unclear
+normal    prompt    binary B4@paired B3@paired -0.0007 0.0029          89 unclear
+normal    prompt    binary     B4-K1 base_rate  0.0011 0.0062          89 unclear
+normal    prompt    binary     B4-K1        B1 -0.0018 0.0029          89 unclear
+normal    prompt    binary     B4@K2     B4-K1  0.0060 0.0022          89   worse
+normal    prompt    binary     B3@K2     B3@K1  0.0043 0.0020          89   worse
+normal    prompt intercept        B4 base_rate -0.0217 0.0056          89  better
+normal    prompt intercept        B4        B1 -0.0038 0.0034          89  better
+normal    prompt intercept        B4        B2 -0.0049 0.0026          89  better
+normal    prompt intercept        B4     B4-K1  0.0000 0.0000          89 unclear
+normal    prompt intercept        B4        B3 -0.0025 0.0034          89 unclear
+normal    prompt intercept B4@paired base_rate -0.0217 0.0056          89  better
+normal    prompt intercept B4@paired        B1 -0.0038 0.0034          89  better
+normal    prompt intercept B4@paired        B2 -0.0049 0.0026          89  better
+normal    prompt intercept B4@paired     B4-K1  0.0000 0.0000          89 unclear
+normal    prompt intercept B4@paired B3@paired -0.0025 0.0034          89 unclear
+normal    prompt intercept     B4-K1 base_rate -0.0217 0.0056          89  better
+normal    prompt intercept     B4-K1        B1 -0.0038 0.0034          89  better
+normal    prompt intercept     B4@K2     B4-K1  0.0051 0.0016          89   worse
+normal    prompt intercept     B3@K2     B3@K1  0.0004 0.0027          89 unclear
+normal    within    binary        B4 base_rate  0.0001 0.0063          89 unclear
+normal    within    binary        B4        B1 -0.0008 0.0033          89 unclear
+normal    within    binary        B4        B2 -0.0086 0.0034          89  better
+normal    within    binary        B4     B4-K1  0.0000 0.0000          89 unclear
+normal    within    binary        B4        B3 -0.0008 0.0031          89 unclear
+normal    within    binary B4@paired base_rate  0.0001 0.0063          89 unclear
+normal    within    binary B4@paired        B1 -0.0008 0.0033          89 unclear
+normal    within    binary B4@paired        B2 -0.0086 0.0034          89  better
+normal    within    binary B4@paired     B4-K1  0.0000 0.0000          89 unclear
+normal    within    binary B4@paired B3@paired -0.0008 0.0031          89 unclear
+normal    within    binary     B4-K1 base_rate  0.0001 0.0063          89 unclear
+normal    within    binary     B4-K1        B1 -0.0008 0.0033          89 unclear
+normal    within    binary     B4@K2     B4-K1  0.0054 0.0019          89   worse
+normal    within    binary     B3@K2     B3@K1  0.0023 0.0018          89   worse
+normal    within intercept        B4 base_rate -0.0222 0.0060          89  better
+normal    within intercept        B4        B1 -0.0027 0.0038          89 unclear
+normal    within intercept        B4        B2 -0.0068 0.0028          89  better
+normal    within intercept        B4     B4-K1  0.0000 0.0000          89 unclear
+normal    within intercept        B4        B3 -0.0026 0.0035          89 unclear
+normal    within intercept B4@paired base_rate -0.0222 0.0060          89  better
+normal    within intercept B4@paired        B1 -0.0027 0.0038          89 unclear
+normal    within intercept B4@paired        B2 -0.0068 0.0028          89  better
+normal    within intercept B4@paired     B4-K1  0.0000 0.0000          89 unclear
+normal    within intercept B4@paired B3@paired -0.0026 0.0035          89 unclear
+normal    within intercept     B4-K1 base_rate -0.0222 0.0060          89  better
+normal    within intercept     B4-K1        B1 -0.0027 0.0038          89 unclear
+normal    within intercept     B4@K2     B4-K1  0.0053 0.0015          89   worse
+normal    within intercept     B3@K2     B3@K1 -0.0003 0.0026          89 unclear
+domain            Arts & Humanities  ...  Social Sciences
+pool   model                         ...                 
+expert B1                    0.6557  ...           0.6885
+       B2                    0.6530  ...           0.6787
+       B3                    0.6565  ...           0.6852
+       B3@paired             0.6565  ...           0.6854
+       B4                    0.6537  ...           0.6879
+       B4-K1                 0.6537  ...           0.6861
+       B4@paired             0.6537  ...           0.6861
+       base_rate             0.6536  ...           0.6818
+normal B1                    0.6422  ...           0.6465
+       B2                    0.6435  ...           0.6463
+       B3                    0.6414  ...           0.6453
+       B3@paired             0.6414  ...           0.6453
+       B4                    0.6472  ...           0.6606
+       B4-K1                 0.6472  ...           0.6606
+       B4@paired             0.6472  ...           0.6606
+       base_rate             0.6418  ...           0.6549
+
+[16 rows x 4 columns]
+  pool  split   variant                                     domain test model    versus    diff   ci95  annotators verdict
+expert within    binary                          Arts & Humanities  all    B4 base_rate  0.0174 0.0142          23   worse
+expert within    binary                          Arts & Humanities  all    B4        B1 -0.0002 0.0065          23 unclear
+expert within    binary                          Arts & Humanities  all    B4        B2  0.0025 0.0120          23 unclear
+expert within    binary                          Arts & Humanities  all    B4     B4-K1  0.0000 0.0000          23 unclear
+expert within    binary                          Arts & Humanities  all    B4        B3 -0.0006 0.0065          23 unclear
+expert within    binary                         Health and welfare  all    B4 base_rate -0.0043 0.0253          19 unclear
+expert within    binary                         Health and welfare  all    B4        B1 -0.0201 0.0190          19  better
+expert within    binary                         Health and welfare  all    B4        B2 -0.0072 0.0136          19 unclear
+expert within    binary                         Health and welfare  all    B4     B4-K1  0.0000 0.0000          19 unclear
+expert within    binary                         Health and welfare  all    B4        B3 -0.0196 0.0178          19  better
+expert within    binary Information and Communication Technologies  all    B4 base_rate  0.0044 0.0504          12 unclear
+expert within    binary Information and Communication Technologies  all    B4        B1 -0.0022 0.0106          12 unclear
+expert within    binary Information and Communication Technologies  all    B4        B2 -0.0155 0.0301          12 unclear
+expert within    binary Information and Communication Technologies  all    B4     B4-K1  0.0000 0.0000          12 unclear
+expert within    binary Information and Communication Technologies  all    B4        B3 -0.0004 0.0135          12 unclear
+expert within    binary                            Social Sciences  all    B4 base_rate  0.0002 0.0282          15 unclear
+expert within    binary                            Social Sciences  all    B4        B1  0.0019 0.0123          15 unclear
+expert within    binary                            Social Sciences  all    B4        B2  0.0081 0.0182          15 unclear
+expert within    binary                            Social Sciences  all    B4     B4-K1  0.0049 0.0059          15 unclear
+expert within    binary                            Social Sciences  all    B4        B3  0.0068 0.0092          15 unclear
+expert within intercept                          Arts & Humanities  all    B4 base_rate -0.0039 0.0143          23 unclear
+expert within intercept                          Arts & Humanities  all    B4        B1  0.0009 0.0086          23 unclear
+expert within intercept                          Arts & Humanities  all    B4        B2  0.0032 0.0089          23 unclear
+expert within intercept                          Arts & Humanities  all    B4     B4-K1  0.0000 0.0000          23 unclear
+expert within intercept                          Arts & Humanities  all    B4        B3  0.0010 0.0087          23 unclear
+expert within intercept                         Health and welfare  all    B4 base_rate -0.0237 0.0217          19  better
+expert within intercept                         Health and welfare  all    B4        B1 -0.0203 0.0217          19 unclear
+expert within intercept                         Health and welfare  all    B4        B2 -0.0010 0.0081          19 unclear
+expert within intercept                         Health and welfare  all    B4     B4-K1  0.0000 0.0000          19 unclear
+expert within intercept                         Health and welfare  all    B4        B3 -0.0174 0.0233          19 unclear
+expert within intercept Information and Communication Technologies  all    B4 base_rate -0.0093 0.0310          12 unclear
+expert within intercept Information and Communication Technologies  all    B4        B1  0.0081 0.0127          12 unclear
+expert within intercept Information and Communication Technologies  all    B4        B2  0.0023 0.0273          12 unclear
+expert within intercept Information and Communication Technologies  all    B4     B4-K1  0.0000 0.0000          12 unclear
+expert within intercept Information and Communication Technologies  all    B4        B3  0.0101 0.0118          12 unclear
+expert within intercept                            Social Sciences  all    B4 base_rate -0.0028 0.0239          15 unclear
+expert within intercept                            Social Sciences  all    B4        B1 -0.0013 0.0127          15 unclear
+expert within intercept                            Social Sciences  all    B4        B2  0.0062 0.0197          15 unclear
+expert within intercept                            Social Sciences  all    B4     B4-K1  0.0000 0.0000          15 unclear
+expert within intercept                            Social Sciences  all    B4        B3  0.0041 0.0098          15 unclear
+normal within    binary                          Arts & Humanities  all    B4 base_rate  0.0179 0.0137          79   worse
+normal within    binary                          Arts & Humanities  all    B4        B1  0.0055 0.0063          79 unclear
+normal within    binary                          Arts & Humanities  all    B4        B2  0.0025 0.0075          79 unclear
+normal within    binary                          Arts & Humanities  all    B4     B4-K1  0.0000 0.0000          79 unclear
+normal within    binary                          Arts & Humanities  all    B4        B3  0.0058 0.0063          79 unclear
+normal within    binary                         Health and welfare  all    B4 base_rate -0.0030 0.0243          76 unclear
+normal within    binary                         Health and welfare  all    B4        B1  0.0050 0.0132          76 unclear
+normal within    binary                         Health and welfare  all    B4        B2  0.0043 0.0144          76 unclear
+normal within    binary                         Health and welfare  all    B4     B4-K1  0.0000 0.0000          76 unclear
+normal within    binary                         Health and welfare  all    B4        B3  0.0089 0.0130          76 unclear
+normal within    binary Information and Communication Technologies  all    B4 base_rate  0.0346 0.0218          68   worse
+normal within    binary Information and Communication Technologies  all    B4        B1 -0.0011 0.0084          68 unclear
+normal within    binary Information and Communication Technologies  all    B4        B2  0.0050 0.0125          68 unclear
+normal within    binary Information and Communication Technologies  all    B4     B4-K1  0.0000 0.0000          68 unclear
+normal within    binary Information and Communication Technologies  all    B4        B3  0.0048 0.0078          68 unclear
+normal within    binary                            Social Sciences  all    B4 base_rate  0.0138 0.0217          74 unclear
+normal within    binary                            Social Sciences  all    B4        B1  0.0183 0.0113          74   worse
+normal within    binary                            Social Sciences  all    B4        B2  0.0159 0.0123          74   worse
+normal within    binary                            Social Sciences  all    B4     B4-K1  0.0000 0.0000          74 unclear
+normal within    binary                            Social Sciences  all    B4        B3  0.0193 0.0103          74   worse
+normal within intercept                          Arts & Humanities  all    B4 base_rate -0.0068 0.0092          79 unclear
+normal within intercept                          Arts & Humanities  all    B4        B1  0.0058 0.0067          79 unclear
+normal within intercept                          Arts & Humanities  all    B4        B2  0.0061 0.0054          79   worse
+normal within intercept                          Arts & Humanities  all    B4     B4-K1  0.0000 0.0000          79 unclear
+normal within intercept                          Arts & Humanities  all    B4        B3  0.0064 0.0066          79 unclear
+normal within intercept                         Health and welfare  all    B4 base_rate -0.0206 0.0181          76  better
+normal within intercept                         Health and welfare  all    B4        B1  0.0006 0.0112          76 unclear
+normal within intercept                         Health and welfare  all    B4        B2  0.0001 0.0120          76 unclear
+normal within intercept                         Health and welfare  all    B4     B4-K1  0.0000 0.0000          76 unclear
+normal within intercept                         Health and welfare  all    B4        B3  0.0046 0.0110          76 unclear
+normal within intercept Information and Communication Technologies  all    B4 base_rate  0.0057 0.0167          68 unclear
+normal within intercept Information and Communication Technologies  all    B4        B1  0.0002 0.0114          68 unclear
+normal within intercept Information and Communication Technologies  all    B4        B2  0.0161 0.0130          68   worse
+normal within intercept Information and Communication Technologies  all    B4     B4-K1  0.0000 0.0000          68 unclear
+normal within intercept Information and Communication Technologies  all    B4        B3  0.0066 0.0101          68 unclear
+normal within intercept                            Social Sciences  all    B4 base_rate -0.0034 0.0186          74 unclear
+normal within intercept                            Social Sciences  all    B4        B1  0.0149 0.0113          74   worse
+normal within intercept                            Social Sciences  all    B4        B2  0.0141 0.0124          74   worse
+normal within intercept                            Social Sciences  all    B4     B4-K1  0.0000 0.0000          74 unclear
+normal within intercept                            Social Sciences  all    B4        B3  0.0158 0.0103          74   worse

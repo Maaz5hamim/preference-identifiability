@@ -1,0 +1,26 @@
+# Step 3 one-factor-at-a-time sweeps. Each entry overrides `synthetic` in base.yaml.
+seeds: [100, 120]            # 20 for the final figures (10 in the Step 3 run)
+decisiveness: 0.80           # base value
+mirror_single_group: true    # K*=1 copy of every distinct setting (H1 spurious groups)
+
+factors:
+  labels_per_annotator: [5, 15, 150, 500]
+  minority_share: [0.05, 0.10, 0.40]      # 0.05 uses M=80; an M=80 reference at 0.25 is added
+  overlap: [0.10, 0.60]
+  separation: [0.20, 0.85]
+  eps_mean: [0.05, 0.30]
+  decisiveness: [0.70, 0.90]
+
+selection:
+  holdout_fraction: 0.20     # of each annotator's comparisons (at least one)
+  k_values: [1, 2, 3, 4]
+test_comparisons_per_annotator: 50
+# Run only where labels_per_annotator == 5, and at the base setting.
+low_label_priors: {uniform: [1.0, 1.0], default: [2.0, 8.0], strong: [4.0, 16.0]}
+
+# Step 3 gate, written before the sweep was run.
+gate:
+  all_runs_complete: true
+  no_missing_metrics: true
+  min_converged_fraction: 0.95
+  rerun_sample_identical: 5   # number of (cell, seed) runs repeated and compared

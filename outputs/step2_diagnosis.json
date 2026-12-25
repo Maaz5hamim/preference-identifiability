@@ -1,0 +1,15 @@
+{
+  "no_pooling_pairs": {
+    "pairs": 2614,
+    "rho_token_difference": 0.4395526397104287
+  },
+  "pooled_pairs": {
+    "pairs": 7843,
+    "rho_token_difference": 0.2412523868303454
+  },
+  "all_pairs": {
+    "pairs": 10457,
+    "rho_token_difference": 0.3587892219330797
+  },
+  "base_eps_mae_guessing_median": 0.061031558766219386
+}

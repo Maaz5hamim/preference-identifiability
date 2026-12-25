@@ -1,0 +1,193 @@
+{
+  "pool_size": 10457,
+  "w_norm": 2.856555236869323,
+  "eps_mae_mean": 0.030112213718316246,
+  "eps_mae_sd": 0.002990179179563499,
+  "eps_mae_max": 0.03723620260696505,
+  "eps_mae_threshold": 0.04,
+  "uninformed_mae": 0.075,
+  "ari_min": 0.8929702343255225,
+  "cosine_min": 0.9202939290519001,
+  "runs": [
+    {
+      "seed": 1000,
+      "ari": 1.0,
+      "eps_mae": 0.025816569573823788,
+      "min_cosine": 0.9495208908707061,
+      "converged": true,
+      "iterations": 37,
+      "w_norm": 2.856555236869323
+    },
+    {
+      "seed": 1001,
+      "ari": 1.0,
+      "eps_mae": 0.03088621296543882,
+      "min_cosine": 0.9636333166506504,
+      "converged": true,
+      "iterations": 48,
+      "w_norm": 2.856555236869323
+    },
+    {
+      "seed": 1002,
+      "ari": 1.0,
+      "eps_mae": 0.03181012130915374,
+      "min_cosine": 0.9742314451184402,
+      "converged": true,
+      "iterations": 33,
+      "w_norm": 2.856555236869323
+    },
+    {
+      "seed": 1003,
+      "ari": 0.8929702343255225,
+      "eps_mae": 0.030559023220671833,
+      "min_cosine": 0.9202939290519001,
+      "converged": true,
+      "iterations": 52,
+      "w_norm": 2.856555236869323
+    },
+    {
+      "seed": 1004,
+      "ari": 1.0,
+      "eps_mae": 0.030930611104808093,
+      "min_cosine": 0.9560837649417637,
+      "converged": true,
+      "iterations": 45,
+      "w_norm": 2.856555236869323
+    },
+    {
+      "seed": 1005,
+      "ari": 1.0,
+      "eps_mae": 0.027143068157815475,
+      "min_cosine": 0.9700273621988581,
+      "converged": true,
+      "iterations": 39,
+      "w_norm": 2.856555236869323
+    },
+    {
+      "seed": 1006,
+      "ari": 1.0,
+      "eps_mae": 0.030521745703411974,
+      "min_cosine": 0.9571951310946091,
+      "converged": true,
+      "iterations": 37,
+      "w_norm": 2.856555236869323
+    },
+    {
+      "seed": 1007,
+      "ari": 0.8956145768993206,
+      "eps_mae": 0.03050822110186587,
+      "min_cosine": 0.9762911633682296,
+      "converged": true,
+      "iterations": 42,
+      "w_norm": 2.856555236869323
+    },
+    {
+      "seed": 1008,
+      "ari": 1.0,
+      "eps_mae": 0.025740382042685535,
+      "min_cosine": 0.9722276966748533,
+      "converged": true,
+      "iterations": 41,
+      "w_norm": 2.856555236869323
+    },
+    {
+      "seed": 1009,
+      "ari": 1.0,
+      "eps_mae": 0.03160305339590737,
+      "min_cosine": 0.9504944171554235,
+      "converged": true,
+      "iterations": 54,
+      "w_norm": 2.856555236869323
+    },
+    {
+      "seed": 1010,
+      "ari": 1.0,
+      "eps_mae": 0.029008006287115327,
+      "min_cosine": 0.9721876840577008,
+      "converged": true,
+      "iterations": 47,
+      "w_norm": 2.856555236869323
+    },
+    {
+      "seed": 1011,
+      "ari": 1.0,
+      "eps_mae": 0.03361588578160216,
+      "min_cosine": 0.9396587741094711,
+      "converged": true,
+      "iterations": 66,
+      "w_norm": 2.856555236869323
+    },
+    {
+      "seed": 1012,
+      "ari": 1.0,
+      "eps_mae": 0.030969108192238182,
+      "min_cosine": 0.9630063296167845,
+      "converged": true,
+      "iterations": 35,
+      "w_norm": 2.856555236869323
+    },
+    {
+      "seed": 1013,
+      "ari": 1.0,
+      "eps_mae": 0.02850721132929097,
+      "min_cosine": 0.951347113739931,
+      "converged": true,
+      "iterations": 38,
+      "w_norm": 2.856555236869323
+    },
+    {
+      "seed": 1014,
+      "ari": 1.0,
+      "eps_mae": 0.03057209109273403,
+      "min_cosine": 0.9416986335960725,
+      "converged": true,
+      "iterations": 68,
+      "w_norm": 2.856555236869323
+    },
+    {
+      "seed": 1015,
+      "ari": 1.0,
+      "eps_mae": 0.03148991990123382,
+      "min_cosine": 0.9389449401923989,
+      "converged": true,
+      "iterations": 56,
+      "w_norm": 2.856555236869323
+    },
+    {
+      "seed": 1016,
+      "ari": 1.0,
+      "eps_mae": 0.023770821254865578,
+      "min_cosine": 0.9697094577159474,
+      "converged": true,
+      "iterations": 35,
+      "w_norm": 2.856555236869323
+    },
+    {
+      "seed": 1017,
+      "ari": 1.0,
+      "eps_mae": 0.02906971451868625,
+      "min_cosine": 0.9575506063028613,
+      "converged": true,
+      "iterations": 48,
+      "w_norm": 2.856555236869323
+    },
+    {
+      "seed": 1018,
+      "ari": 1.0,
+      "eps_mae": 0.03723620260696505,
+      "min_cosine": 0.9715081760057833,
+      "converged": true,
+      "iterations": 56,
+      "w_norm": 2.856555236869323
+    },
+    {
+      "seed": 1019,
+      "ari": 0.8929702343255225,
+      "eps_mae": 0.032486304826010955,
+      "min_cosine": 0.954027390251591,
+      "converged": true,
+      "iterations": 44,
+      "w_norm": 2.856555236869323
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+\begin{tabular}{lcccccc}
+\toprule
+Model & ARI & MAE$(\hat\epsilon)$ & Minority bias & Min.\ acc.\ (disagr.) & NLL & ECE \\
+\midrule
+B1 & -- & -- & -- & 0.26\,{\scriptsize$\pm$0.02} & 0.617\,{\scriptsize$\pm$0.006} & 0.034 \\
+B2 & -- & 0.082\,{\scriptsize$\pm$0.004} & $+0.062$\,{\scriptsize$\pm$0.014} & 0.25\,{\scriptsize$\pm$0.03} & 0.644\,{\scriptsize$\pm$0.005} & 0.062 \\
+B3, pre-set $K$ & 0.03\,{\scriptsize$\pm$0.07} & -- & -- & 0.28\,{\scriptsize$\pm$0.06} & 0.614\,{\scriptsize$\pm$0.006} & 0.034 \\
+B3, paired $K$ & 0.17\,{\scriptsize$\pm$0.16} & -- & -- & 0.36\,{\scriptsize$\pm$0.10} & 0.612\,{\scriptsize$\pm$0.006} & 0.036 \\
+B3, oracle $K$ & 0.53\,{\scriptsize$\pm$0.13} & -- & -- & 0.70\,{\scriptsize$\pm$0.05} & 0.610\,{\scriptsize$\pm$0.008} & 0.036 \\
+B4-K1 & 0.00\,{\scriptsize$\pm$0.00} & 0.061\,{\scriptsize$\pm$0.004} & $+0.096$\,{\scriptsize$\pm$0.013} & 0.17\,{\scriptsize$\pm$0.02} & 0.602\,{\scriptsize$\pm$0.007} & 0.032 \\
+B4, pre-set $K$ & 0.05\,{\scriptsize$\pm$0.10} & 0.060\,{\scriptsize$\pm$0.004} & $+0.089$\,{\scriptsize$\pm$0.018} & 0.21\,{\scriptsize$\pm$0.07} & 0.601\,{\scriptsize$\pm$0.007} & 0.032 \\
+B4, paired $K$ & 0.18\,{\scriptsize$\pm$0.17} & 0.058\,{\scriptsize$\pm$0.004} & $+0.070$\,{\scriptsize$\pm$0.021} & 0.30\,{\scriptsize$\pm$0.12} & 0.598\,{\scriptsize$\pm$0.007} & 0.033 \\
+B4, oracle $K$ & 0.79\,{\scriptsize$\pm$0.07} & 0.048\,{\scriptsize$\pm$0.003} & $-0.013$\,{\scriptsize$\pm$0.009} & 0.79\,{\scriptsize$\pm$0.02} & 0.591\,{\scriptsize$\pm$0.007} & 0.037 \\
+\midrule
+No-data guess & -- & 0.060 & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,132 @@
+[
+  {
+    "seed": 2,
+    "set": "gate",
+    "wrong_fit": [
+      39
+    ],
+    "wrong_oracle": [],
+    "eps": [
+      0.34
+    ],
+    "eps_fit": [
+      0.382
+    ],
+    "objective": [
+      -4794.066,
+      -4794.066,
+      -4794.066
+    ],
+    "true_group": [
+      1
+    ],
+    "oracle_p_true_group": [
+      0.5844
+    ],
+    "fit_p_true_group": [
+      0.3826
+    ]
+  },
+  {
+    "seed": 1003,
+    "set": "pilot",
+    "wrong_fit": [
+      35
+    ],
+    "wrong_oracle": [],
+    "eps": [
+      0.332
+    ],
+    "eps_fit": [
+      0.473
+    ],
+    "objective": [
+      -4807.706,
+      -4807.706,
+      -4807.705
+    ],
+    "true_group": [
+      1
+    ],
+    "oracle_p_true_group": [
+      0.944
+    ],
+    "fit_p_true_group": [
+      0.3095
+    ]
+  },
+  {
+    "seed": 1005,
+    "set": "pilot",
+    "wrong_fit": [],
+    "wrong_oracle": [
+      27
+    ],
+    "eps": [],
+    "eps_fit": [],
+    "objective": [
+      -4805.466,
+      -4805.466,
+      -4805.466
+    ],
+    "true_group": [],
+    "oracle_p_true_group": [],
+    "fit_p_true_group": []
+  },
+  {
+    "seed": 1007,
+    "set": "pilot",
+    "wrong_fit": [
+      2
+    ],
+    "wrong_oracle": [],
+    "eps": [
+      0.318
+    ],
+    "eps_fit": [
+      0.31
+    ],
+    "objective": [
+      -4805.662,
+      -4805.662,
+      -4805.662
+    ],
+    "true_group": [
+      0
+    ],
+    "oracle_p_true_group": [
+      0.542
+    ],
+    "fit_p_true_group": [
+      0.2356
+    ]
+  },
+  {
+    "seed": 1019,
+    "set": "pilot",
+    "wrong_fit": [
+      31
+    ],
+    "wrong_oracle": [],
+    "eps": [
+      0.307
+    ],
+    "eps_fit": [
+      0.484
+    ],
+    "objective": [
+      -4761.943,
+      -4761.943,
+      -4761.943
+    ],
+    "true_group": [
+      1
+    ],
+    "oracle_p_true_group": [
+      0.9936
+    ],
+    "fit_p_true_group": [
+      0.3322
+    ]
+  }
+]

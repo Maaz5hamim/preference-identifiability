@@ -1,0 +1,28 @@
+# Post-hoc analyses added in response to a review of the paper draft.
+# Written before any of them was run. None changes a pre-specified rule or threshold.
+
+k_selection:          # synthetic, every Step 3 setting and seed (configs/ofat.yaml, grids_2d.yaml)
+  criteria: [preset, paired, argmin, disjoint_1se, disjoint_argmin, bic, icl, oracle]
+  disjoint_fraction: 0.20     # of distinct comparisons, held out for every annotator
+  # BIC = -2 log-likelihood + p log(labels); p = K*d + (K-1), plus M flip rates for B4.
+  # ICL = BIC + 2 * entropy of annotator group posteriors.
+  reading_rule: >
+    Report, per criterion, the number of two-group settings meeting all three recoverability
+    thresholds and the share of single-group runs selecting K >= 2. A criterion improves on
+    the pre-set rule only if it recovers more settings with a spurious share of at most 0.05.
+
+drift:                # base setting of Step 4; paired by seed
+  labels_per_annotator: [60, 150]
+  repeat_fraction: [0.0, 0.10, 0.25, 0.50]
+  seeds: [100, 120]
+  profiles: [late, ramp]      # late: eps for 70% of labels, then 3 eps. ramp: eps to 3 eps.
+  # Each profile has a control with a constant rate equal to its realised mean per annotator,
+  # so that non-stationarity is separated from simply having more noise.
+  reading_rule: >
+    Profile minus matched control, paired by seed. A difference counts when its 95% t
+    interval excludes zero.
+
+multipref_intercept:  # the intercept variant is extended to experts and domain refits
+  reading_rule: >
+    Count folds selecting K >= 2 with an intercept, and check forced K = 2 on all data for
+    seed stability and association with annotator subject, degree and category mix.

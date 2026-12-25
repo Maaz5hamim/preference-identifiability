@@ -1,0 +1,59 @@
+# Data sources, pinned for reproducibility.
+data:
+  dataset: allenai/multipref
+  dataset_revision: 12910233a0238a997ebe425656e9dfed7b0ff031
+  dataset_file: data/train-00000-of-00001.parquet
+  cache_dir: data/cache
+
+embedding:
+  model: sentence-transformers/all-MiniLM-L6-v2
+  model_revision: 1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+  max_word_pieces: 256
+  batch_size: 64
+
+features:
+  dim: 32
+
+model:
+  l2: 1.0
+  beta_a: 2.0
+  beta_b: 8.0
+  restarts: 8
+  max_iter: 500
+  tol: 1.0e-8
+
+# Synthetic base setting (PLAN.md section 4).
+synthetic:
+  n_annotators: 40
+  labels_per_annotator: 60
+  n_groups: 2
+  minority_share: 0.25
+  overlap: 0.30
+  separation: 0.50          # cosine distance between w_1 and w_2
+  repeat_fraction: 0.0
+  eps: {type: beta, mean: 0.15, concentration: 20}
+  opinion: fixed            # fixed | resampled
+  drift: false
+
+# Rules fixed before the calibration pilot was run.
+calibration:
+  target_decisiveness: 0.80 # mean of max(p, 1-p) over the feature pool; sets ||w_g||
+  pilot_seeds: [1000, 1020] # half-open range, disjoint from the gate seeds
+  mae_rule_sd: 3.0          # threshold = pilot mean + 3 SD, rounded up to 0.005
+
+# Easy-data recovery gate (PLAN.md section 3).
+easy_gate:
+  n_annotators: 40
+  labels_per_annotator: 200
+  n_groups: 2
+  minority_share: 0.25
+  overlap: 0.60
+  separation: 0.85
+  repeat_fraction: 0.20
+  eps: {type: uniform, low: 0.05, high: 0.35}
+  opinion: fixed
+  drift: false
+  seeds: [0, 10]
+  min_ari: 0.95             # on the MEAN over seeds; changed post hoc, see PLAN.md change log
+  min_cosine: 0.90
+  max_eps_mae: 0.040        # from the pilot (outputs/calibration_pilot.json), set before the gate ran

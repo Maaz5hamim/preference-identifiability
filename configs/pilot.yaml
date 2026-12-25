@@ -1,0 +1,30 @@
+# Step 2 pass criteria. Written before scripts/run_pilot.py was first run; do not tune to results.
+seeds: [2000, 2010]          # unused by the Step 1 pilot and gate
+
+dimension:
+  candidates: [16, 32, 64]
+  default: 32
+  max_ari_deficit_vs_16: 0.10      # keep d=32 unless d=16 beats it by more than this (mean ARI)
+  base_ari_informative: [0.30, 0.95]   # base setting must be neither at floor nor ceiling
+
+overlap_graph:
+  labels_per_annotator: [5, 15, 60, 150, 500]
+  annotators: [40, 80]
+  overlap: [0.10, 0.30, 0.60]
+  repeat_fraction: [0.0, 0.10, 0.25, 0.50]
+  max_fraction_error: 0.01
+  max_build_seconds: 1.0
+
+chunking:
+  # |Spearman rho| between ||phi|| and each length variable must stay below this.
+  max_abs_rho: 0.30
+
+runtime:
+  max_projected_hours: 8.0         # B4 fits for Steps 3-4, one process, this laptop
+  projected_settings: 120          # ~59 OFAT/grid cells plus K*=1 mirrors
+  projected_seeds: 10
+
+# Reported only, no pass criterion.
+descriptive:
+  overlap: [0.10, 0.30, 0.60]
+  decisiveness: [0.70, 0.80, 0.90]

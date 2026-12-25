@@ -1,0 +1,28 @@
+{
+  "runs_expected": 950,
+  "runs_stored": 950,
+  "all_runs_complete": true,
+  "metrics_with_missing_values": [],
+  "converged_fraction": 0.9989860583016477,
+  "converged_fraction_by_model": {
+    "B2": 0.9926315789473684,
+    "B3": 1.0,
+    "B3@paired": 1.0,
+    "B3@true_k": 1.0,
+    "B4": 1.0,
+    "B4-K1": 1.0,
+    "B4-pooled@true_k": 1.0,
+    "B4-prior-strong@true_k": 1.0,
+    "B4-prior-uniform@true_k": 1.0,
+    "B4@paired": 1.0,
+    "B4@true_k": 0.9989473684210526
+  },
+  "rerun_identical": "5/5",
+  "checks": {
+    "all_runs_complete": true,
+    "no_missing_metrics": true,
+    "converged": true,
+    "rerun_identical": true
+  },
+  "passed": true
+}

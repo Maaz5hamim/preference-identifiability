@@ -1,0 +1,16 @@
+{
+  "runs_expected": 800,
+  "runs_stored": 800,
+  "metrics_with_missing_values": [],
+  "converged_fraction": 1.0,
+  "step3_runs_reproduced": "140/140",
+  "rerun_identical": "5/5",
+  "checks": {
+    "all_runs_complete": true,
+    "no_missing_metrics": true,
+    "converged": true,
+    "matches_step3": true,
+    "rerun_identical": true
+  },
+  "passed": true
+}

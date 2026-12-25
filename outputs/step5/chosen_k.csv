@@ -1,0 +1,137 @@
+pool,split,variant,domain,model,1.0,2.0,3.0,4.0
+expert,annotator,binary,-,B3,10,0,0,0
+expert,annotator,binary,-,B3@paired,6,4,0,0
+expert,annotator,binary,-,B4,10,0,0,0
+expert,annotator,binary,-,B4@paired,10,0,0,0
+expert,annotator,intercept,-,B3,10,0,0,0
+expert,annotator,intercept,-,B3@paired,6,4,0,0
+expert,annotator,intercept,-,B4,10,0,0,0
+expert,annotator,intercept,-,B4@paired,10,0,0,0
+expert,prompt,binary,-,B3,10,0,0,0
+expert,prompt,binary,-,B3@paired,8,2,0,0
+expert,prompt,binary,-,B4,10,0,0,0
+expert,prompt,binary,-,B4@paired,10,0,0,0
+expert,prompt,intercept,-,B3,10,0,0,0
+expert,prompt,intercept,-,B3@paired,8,2,0,0
+expert,prompt,intercept,-,B4,10,0,0,0
+expert,prompt,intercept,-,B4@paired,10,0,0,0
+expert,within,binary,-,B3,10,0,0,0
+expert,within,binary,-,B3@paired,9,1,0,0
+expert,within,binary,-,B4,10,0,0,0
+expert,within,binary,-,B4@paired,10,0,0,0
+expert,within,binary,Arts & Humanities,B3,10,0,0,0
+expert,within,binary,Arts & Humanities,B3@paired,10,0,0,0
+expert,within,binary,Arts & Humanities,B4,10,0,0,0
+expert,within,binary,Arts & Humanities,B4@paired,10,0,0,0
+expert,within,binary,Health and welfare,B3,9,0,1,0
+expert,within,binary,Health and welfare,B3@paired,8,1,1,0
+expert,within,binary,Health and welfare,B4,10,0,0,0
+expert,within,binary,Health and welfare,B4@paired,9,0,1,0
+expert,within,binary,Information and Communication Technologies,B3,10,0,0,0
+expert,within,binary,Information and Communication Technologies,B3@paired,10,0,0,0
+expert,within,binary,Information and Communication Technologies,B4,10,0,0,0
+expert,within,binary,Information and Communication Technologies,B4@paired,10,0,0,0
+expert,within,binary,Social Sciences,B3,10,0,0,0
+expert,within,binary,Social Sciences,B3@paired,9,1,0,0
+expert,within,binary,Social Sciences,B4,9,0,0,1
+expert,within,binary,Social Sciences,B4@paired,10,0,0,0
+expert,within,intercept,-,B3,10,0,0,0
+expert,within,intercept,-,B3@paired,8,2,0,0
+expert,within,intercept,-,B4,10,0,0,0
+expert,within,intercept,-,B4@paired,10,0,0,0
+expert,within,intercept,Arts & Humanities,B3,10,0,0,0
+expert,within,intercept,Arts & Humanities,B3@paired,10,0,0,0
+expert,within,intercept,Arts & Humanities,B4,10,0,0,0
+expert,within,intercept,Arts & Humanities,B4@paired,10,0,0,0
+expert,within,intercept,Health and welfare,B3,10,0,0,0
+expert,within,intercept,Health and welfare,B3@paired,10,0,0,0
+expert,within,intercept,Health and welfare,B4,10,0,0,0
+expert,within,intercept,Health and welfare,B4@paired,10,0,0,0
+expert,within,intercept,Information and Communication Technologies,B3,10,0,0,0
+expert,within,intercept,Information and Communication Technologies,B3@paired,10,0,0,0
+expert,within,intercept,Information and Communication Technologies,B4,10,0,0,0
+expert,within,intercept,Information and Communication Technologies,B4@paired,10,0,0,0
+expert,within,intercept,Social Sciences,B3,10,0,0,0
+expert,within,intercept,Social Sciences,B3@paired,10,0,0,0
+expert,within,intercept,Social Sciences,B4,10,0,0,0
+expert,within,intercept,Social Sciences,B4@paired,10,0,0,0
+normal,annotator,binary,-,B3,10,0,0,0
+normal,annotator,binary,-,B3@paired,10,0,0,0
+normal,annotator,binary,-,B4,10,0,0,0
+normal,annotator,binary,-,B4@paired,10,0,0,0
+normal,annotator,intercept,-,B3,10,0,0,0
+normal,annotator,intercept,-,B3@paired,8,2,0,0
+normal,annotator,intercept,-,B4,10,0,0,0
+normal,annotator,intercept,-,B4@paired,10,0,0,0
+normal,annotator,strong,-,B3,10,0,0,0
+normal,annotator,strong,-,B3@paired,10,0,0,0
+normal,annotator,strong,-,B4,10,0,0,0
+normal,annotator,strong,-,B4@paired,9,0,1,0
+normal,annotator,weighted,-,B3,10,0,0,0
+normal,annotator,weighted,-,B3@paired,10,0,0,0
+normal,annotator,weighted,-,B4,10,0,0,0
+normal,annotator,weighted,-,B4@paired,10,0,0,0
+normal,prompt,binary,-,B3,10,0,0,0
+normal,prompt,binary,-,B3@paired,10,0,0,0
+normal,prompt,binary,-,B4,10,0,0,0
+normal,prompt,binary,-,B4@paired,10,0,0,0
+normal,prompt,intercept,-,B3,10,0,0,0
+normal,prompt,intercept,-,B3@paired,10,0,0,0
+normal,prompt,intercept,-,B4,10,0,0,0
+normal,prompt,intercept,-,B4@paired,10,0,0,0
+normal,prompt,strong,-,B3,10,0,0,0
+normal,prompt,strong,-,B3@paired,10,0,0,0
+normal,prompt,strong,-,B4,10,0,0,0
+normal,prompt,strong,-,B4@paired,10,0,0,0
+normal,prompt,weighted,-,B3,10,0,0,0
+normal,prompt,weighted,-,B3@paired,10,0,0,0
+normal,prompt,weighted,-,B4,10,0,0,0
+normal,prompt,weighted,-,B4@paired,10,0,0,0
+normal,within,binary,-,B3,10,0,0,0
+normal,within,binary,-,B3@paired,10,0,0,0
+normal,within,binary,-,B4,10,0,0,0
+normal,within,binary,-,B4@paired,10,0,0,0
+normal,within,binary,Arts & Humanities,B3,10,0,0,0
+normal,within,binary,Arts & Humanities,B3@paired,10,0,0,0
+normal,within,binary,Arts & Humanities,B4,10,0,0,0
+normal,within,binary,Arts & Humanities,B4@paired,10,0,0,0
+normal,within,binary,Health and welfare,B3,10,0,0,0
+normal,within,binary,Health and welfare,B3@paired,10,0,0,0
+normal,within,binary,Health and welfare,B4,10,0,0,0
+normal,within,binary,Health and welfare,B4@paired,10,0,0,0
+normal,within,binary,Information and Communication Technologies,B3,10,0,0,0
+normal,within,binary,Information and Communication Technologies,B3@paired,10,0,0,0
+normal,within,binary,Information and Communication Technologies,B4,10,0,0,0
+normal,within,binary,Information and Communication Technologies,B4@paired,10,0,0,0
+normal,within,binary,Social Sciences,B3,10,0,0,0
+normal,within,binary,Social Sciences,B3@paired,10,0,0,0
+normal,within,binary,Social Sciences,B4,10,0,0,0
+normal,within,binary,Social Sciences,B4@paired,10,0,0,0
+normal,within,intercept,-,B3,10,0,0,0
+normal,within,intercept,-,B3@paired,10,0,0,0
+normal,within,intercept,-,B4,10,0,0,0
+normal,within,intercept,-,B4@paired,10,0,0,0
+normal,within,intercept,Arts & Humanities,B3,10,0,0,0
+normal,within,intercept,Arts & Humanities,B3@paired,10,0,0,0
+normal,within,intercept,Arts & Humanities,B4,10,0,0,0
+normal,within,intercept,Arts & Humanities,B4@paired,10,0,0,0
+normal,within,intercept,Health and welfare,B3,10,0,0,0
+normal,within,intercept,Health and welfare,B3@paired,10,0,0,0
+normal,within,intercept,Health and welfare,B4,10,0,0,0
+normal,within,intercept,Health and welfare,B4@paired,10,0,0,0
+normal,within,intercept,Information and Communication Technologies,B3,10,0,0,0
+normal,within,intercept,Information and Communication Technologies,B3@paired,10,0,0,0
+normal,within,intercept,Information and Communication Technologies,B4,10,0,0,0
+normal,within,intercept,Information and Communication Technologies,B4@paired,10,0,0,0
+normal,within,intercept,Social Sciences,B3,10,0,0,0
+normal,within,intercept,Social Sciences,B3@paired,10,0,0,0
+normal,within,intercept,Social Sciences,B4,10,0,0,0
+normal,within,intercept,Social Sciences,B4@paired,10,0,0,0
+normal,within,strong,-,B3,10,0,0,0
+normal,within,strong,-,B3@paired,9,1,0,0
+normal,within,strong,-,B4,10,0,0,0
+normal,within,strong,-,B4@paired,10,0,0,0
+normal,within,weighted,-,B3,10,0,0,0
+normal,within,weighted,-,B3@paired,10,0,0,0
+normal,within,weighted,-,B4,10,0,0,0
+normal,within,weighted,-,B4@paired,10,0,0,0
